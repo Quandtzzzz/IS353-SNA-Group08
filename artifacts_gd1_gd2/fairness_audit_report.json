@@ -1,0 +1,77 @@
+{
+  "raw_rows": 26550,
+  "rows_after_text_label_clean": 24299,
+  "excluded_non_standard_split_rows": 885,
+  "excluded_split_breakdown": {
+    "exclude_bot": 568,
+    "exclude_lang": 316,
+    "exclude_image": 1
+  },
+  "final_total_rows": 23414,
+  "train_rows": 13582,
+  "val_rows": 4525,
+  "test_rows": 5307,
+  "duplicate_utt_id_raw": 0,
+  "duplicate_msg_id": 295,
+  "conv_overlap_train_val": 0,
+  "conv_overlap_train_test": 0,
+  "conv_overlap_val_test": 0,
+  "graph_leakage_status": "DISJOINT_ZERO_OVERLAP",
+  "best_thresholds": {
+    "b1_majority": 0.5,
+    "b21_tfidf": 0.49,
+    "b22_w2v": 0.48,
+    "b23_bert": 0.55,
+    "b3_network": 0.36,
+    "fusion_raw_concat": 0.55,
+    "fusion_early_l2": 0.55,
+    "fusion_late_alpha": 0.55,
+    "nl_lgb_bert": 0.27,
+    "nl_lgb_net": 0.49,
+    "nl_lgb_comb": 0.31,
+    "ext_b1_parent_bert": 0.53,
+    "ext_b2_parent_bert_net": 0.57
+  },
+  "best_params": {
+    "b1_majority": "{'strategy': 'most_frequent'}",
+    "b21_tfidf": "{'C': 1.0, 'class_weight': 'balanced'}",
+    "b22_w2v": "{'C': 0.1, 'class_weight': 'balanced'}",
+    "b23_bert": "{'C': 0.5, 'class_weight': 'balanced'}",
+    "b3_network": "{'C': 5.0, 'class_weight': 'balanced'}",
+    "fusion_raw_concat": "{'C': 0.5, 'class_weight': 'balanced'}",
+    "fusion_early_l2": "{'lambda': 0.25, 'C': 0.5, 'class_weight': 'balanced'}",
+    "fusion_late_alpha": "{'alpha': 0.05}",
+    "nl_lgb_bert": "{'max_depth': 6, 'num_leaves': 31, 'best_iteration': 497}",
+    "nl_lgb_net": "{'max_depth': 4, 'num_leaves': 15, 'best_iteration': 17}",
+    "nl_lgb_comb": "{'max_depth': 6, 'num_leaves': 31, 'best_iteration': 495}",
+    "ext_b1_parent_bert": "{'lambda_p': 0.1, 'C': 0.5, 'class_weight': 'balanced'}",
+    "ext_b2_parent_bert_net": "{'C': 1.0, 'class_weight': 'balanced', 'lambda_p': 0.1, 'lambda_net': 0.25}"
+  },
+  "network_groups": {
+    "1_Degree": [
+      "net_speaker_out_degree_w",
+      "net_speaker_in_degree_w",
+      "net_speaker_out_degree_unw",
+      "net_speaker_in_degree_unw",
+      "net_speaker_degree_ratio"
+    ],
+    "2_PageRank": [
+      "net_speaker_pagerank"
+    ],
+    "3_Dyadic": [
+      "net_pair_reply_count",
+      "net_is_reciprocal",
+      "net_dyadic_intensity"
+    ],
+    "4_ReplyTree": [
+      "net_is_root_comment",
+      "net_reply_tree_depth",
+      "net_is_self_reply"
+    ],
+    "5_ConvScale": [
+      "net_conv_total_utterances",
+      "net_conv_total_speakers",
+      "net_speaker_dominance"
+    ]
+  }
+}
