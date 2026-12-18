@@ -1,0 +1,9 @@
+﻿conversation_id,Demo_Role,Subreddit,Total_Utterances,Unique_Speakers,Toxic_Count,Toxic_Rate_Pct,Max_Reply_Depth,BERT_Mean_Prob,Net_Mean_Prob,EarlyL2_Mean_Prob,LateFusion_Mean_Prob,Rationale_for_Demo
+3,Hoi thoai tham chieu RQ2 (Conv 3),conspiracy,12,10,3,25.0,2,0.367,0.5003,0.345,0.3737,r/conspiracy - Thao luan lanh manh dong nguoi nhung Network-only bao dong nham (de nghi trong SNA Experiment Guide).
+4,Hoi thoai tham chieu RQ2 (Conv 4),TumblrInAction,33,28,5,15.15,3,0.2855,0.5274,0.2932,0.2976,r/TumblrInAction - Cum hoi thoai co nhieu tuong tac nong va binh luan doc hai (de nghi trong SNA Experiment Guide).
+1123,FN -> TP (Mang cuu loi BERT),conspiracy,77,35,2,2.6,6,0.2423,0.4947,0.2556,0.2549,"Chua mau cad_24555 (depth=4, recip=1, nU=77): tranh luan gay gat giup Block-L2 sua dung loi bo sot cua BERT."
+618,FN -> TP (Late & Early Fusion),smuggies,42,31,8,19.05,5,0.3976,0.5207,0.4068,0.4037,Chua mau cad_22708: ca FN->TP duy nhat cua Late Fusion (alpha=0.05) @0.50 va cung chuyen dung o Block-L2.
+815,TP -> FN (Mang lam roi mau dung),subredditcancer,4,3,2,50.0,1,0.5036,0.3801,0.4171,0.4974,"Chua mau cad_20644 (root=1, nU=4): chui boi rat nang nhung thread nho khien dac trung mang keo tụt xac suat xuong duoi 0.50."
+564,FP -> TN (Mang go bao dong gia),conspiracy,3,2,1,33.33,1,0.6235,0.3279,0.5569,0.6087,"Chua mau cad_26558 (root=1, nU=3): tieu de trung tinh chua tu khoa nhay cam duoc Block-L2 keo xuong TN."
+735,TN -> FP (Tranh luan sau vo hai),conspiracy,44,26,8,18.18,6,0.485,0.5183,0.5051,0.4866,"Chua mau cad_10736 (depth=4, recip=1, nU=44): tranh luan lanh manh ve dinh nghia khung bo bi nhanh mang day nham thanh doc hai."
+1071,TN -> FP (Thread dong nguoi),conspiracy,83,31,13,15.66,6,0.3594,0.4838,0.3862,0.3656,"Chua mau cad_16059 (depth=4, nU=83, nS=31): hoi van quan diem trong thread dong nguoi bi mat do tuong tac day thanh FP."
