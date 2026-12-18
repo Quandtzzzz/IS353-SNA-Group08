@@ -1,0 +1,35 @@
+{
+  "task": "L04_L05",
+  "phase": "GD4",
+  "author": "Lamdv1504",
+  "checklist_total_items": 22,
+  "checklist_status_counts": {
+    "Đã đạt": 12,
+    "Đang làm": 5,
+    "Chờ bàn giao": 5
+  },
+  "upstream_verified": {
+    "gd1_gd2_models": 13,
+    "hi03_exact_match": true,
+    "l03_cm_exact_match": true
+  },
+  "pending_teammate_merges": [
+    "HI04",
+    "H04",
+    "Q03",
+    "Q04",
+    "H05",
+    "Q05",
+    "HI05"
+  ],
+  "deliverables_ready_in_branch": [
+    "reports/GD4_L04_Discussion_Conclusion_Limitations.md",
+    "reports/GD4_L05_QA_Defense_Bank.md",
+    "reports/GD4_L05_Final_Report_Master.md",
+    "artifacts_gd4_l04_l05/l05_checklist_audit.csv",
+    "artifacts_gd4_l04_l05/l05_submission_audit.json",
+    "deliverables_gd4_l05/IS353_R11_Group08_Final_Report_Draft.pdf",
+    "deliverables_gd4_l05/IS353_R11_Group08_Final_Report_Draft.docx",
+    "deliverables_gd4_l05/IS353_R11_Group08_Final_Slides.pptx"
+  ]
+}
