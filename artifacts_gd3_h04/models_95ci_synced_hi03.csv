@@ -1,0 +1,13 @@
+﻿Key,Label,Color,Test_PR_AUC,PR_CI_Low,PR_CI_High,Test_F1@T*,F1_CI_Low,F1_CI_High
+b3_network,B3: Network-only (15D),#8C8C8C,0.1666,0.1547,0.1822,0.285,0.2696,0.2991
+nl_lgb_net,LGBM: Network-only (15D),#B0B0B0,0.1693,0.1567,0.183,0.2702,0.2528,0.2863
+b22_w2v,B2.2: Word2Vec + LR,#A6CEE3,0.2997,0.2766,0.3267,0.3791,0.3577,0.4006
+b21_tfidf,B2.1: TF-IDF + LR,#64B5CD,0.4089,0.3776,0.4402,0.411,0.3843,0.4345
+nl_lgb_comb,LGBM: Combined (BERT+Net),#937860,0.4091,0.3792,0.4426,0.4341,0.4079,0.4588
+nl_lgb_bert,LGBM: BERT-only (384D),#C49C94,0.4117,0.3792,0.4462,0.4313,0.4048,0.4535
+fusion_raw_concat,F0: Raw Concat (BERT+Net),#E5AE38,0.429,0.3989,0.4619,0.4352,0.4097,0.4605
+fusion_early_l2,F1: Block-L2 Early (λ=0.25),#DD8452,0.4306,0.4005,0.463,0.4348,0.4097,0.4592
+fusion_late_alpha,F2: Late Fusion (α=0.05),#55A868,0.4306,0.4001,0.4638,0.4392,0.413,0.4636
+b23_bert,B2.3: BERT-only (Ref),#4C72B0,0.4319,0.4014,0.4643,0.4374,0.4111,0.4619
+ext_b1_parent_bert,Ext B1: BERT + Parent,#C44E52,0.4341,0.4029,0.4653,0.4424,0.4178,0.4657
+ext_b2_parent_bert_net,Ext B2: BERT + Parent + Net,#8172B3,0.4357,0.4056,0.4674,0.4268,0.4011,0.4519
