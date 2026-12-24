@@ -138,8 +138,12 @@ def build_demo_handoff_table(df_test: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def main() -> None:
-    repo_root = Path(__file__).resolve().parent.parent
+def main(repo_root: Path | str | None = None) -> None:
+    repo_root = (
+        Path(repo_root).resolve()
+        if repo_root is not None
+        else Path(__file__).resolve().parent.parent
+    )
     art_out = repo_root / "artifacts_gd3_l03"
     fig_out = repo_root / "figures"
     art_out.mkdir(parents=True, exist_ok=True)
@@ -310,6 +314,9 @@ def main() -> None:
     eau.plot_4way_transition_comparison(trans_df, fig1)
     eau.plot_quadrant_structural_bias(df_test, profile_df, fig2)
 
+    def rel_posix(p: Path) -> str:
+        return p.resolve().relative_to(repo_root).as_posix()
+
     audit = {
         "task": "L03",
         "phase": "GD3",
@@ -325,21 +332,26 @@ def main() -> None:
         "curated_examples_count": int(len(curated_df)),
         "demo_conversations_handoff_count": int(len(demo_df)),
         "outputs": {
-            "transition_matrix_csv": str(trans_csv),
-            "quadrant_network_profile_csv": str(profile_csv),
-            "late_fusion_all_flips_csv": str(late_flips_csv),
-            "early_l2_all_flips_csv": str(early_flips_csv),
-            "curated_12_examples_csv": str(curated_csv),
-            "demo_handoff_csv": str(demo_csv),
-            "figure_transition_comparison": str(fig1),
-            "figure_structural_bias": str(fig2),
+            "transition_matrix_csv": rel_posix(trans_csv),
+            "quadrant_network_profile_csv": rel_posix(profile_csv),
+            "late_fusion_all_flips_csv": rel_posix(late_flips_csv),
+            "early_l2_all_flips_csv": rel_posix(early_flips_csv),
+            "curated_12_examples_csv": rel_posix(curated_csv),
+            "demo_handoff_csv": rel_posix(demo_csv),
+            "figure_transition_comparison": rel_posix(fig1),
+            "figure_structural_bias": rel_posix(fig2),
         },
     }
     audit_json = art_out / "l03_error_analysis_audit.json"
     with open(audit_json, "w", encoding="utf-8") as fh:
         json.dump(audit, fh, indent=2, ensure_ascii=False)
 
-    print(f"\n[DONE] Da xuat toan bo ket qua L03 vao:\n  - {art_out}\n  - {fig1}\n  - {fig2}")
+    print(
+        "\n[DONE] Da xuat toan bo ket qua L03 (duong dan tuong doi):\n"
+        f"  - {rel_posix(art_out)}/\n"
+        f"  - {rel_posix(fig1)}\n"
+        f"  - {rel_posix(fig2)}"
+    )
 
 
 if __name__ == "__main__":
