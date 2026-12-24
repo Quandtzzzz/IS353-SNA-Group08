@@ -9,10 +9,10 @@
   "comparisons_evaluated": 11,
   "exact_match_with_master_summary": true,
   "outputs": {
-    "bootstrap_ci_csv": "D:\\MXH CAOCAO\\IS353-SNA-Group08\\artifacts_gd3_hi03\\hi03_bootstrap_95ci_summary.csv",
-    "mcnemar_csv": "D:\\MXH CAOCAO\\IS353-SNA-Group08\\artifacts_gd3_hi03\\hi03_mcnemar_test_results.csv",
-    "paired_bootstrap_csv": "D:\\MXH CAOCAO\\IS353-SNA-Group08\\artifacts_gd3_hi03\\hi03_paired_bootstrap_results.csv",
-    "figure_ci_all_models": "D:\\MXH CAOCAO\\IS353-SNA-Group08\\figures\\hi03_bootstrap_95ci_all_models.png",
-    "figure_paired_delta": "D:\\MXH CAOCAO\\IS353-SNA-Group08\\figures\\hi03_paired_delta_ci_vs_bert.png"
+    "bootstrap_ci_csv": "artifacts_gd3_hi03/hi03_bootstrap_95ci_summary.csv",
+    "mcnemar_csv": "artifacts_gd3_hi03/hi03_mcnemar_test_results.csv",
+    "paired_bootstrap_csv": "artifacts_gd3_hi03/hi03_paired_bootstrap_results.csv",
+    "figure_ci_all_models": "figures/hi03_bootstrap_95ci_all_models.png",
+    "figure_paired_delta": "figures/hi03_paired_delta_ci_vs_bert.png"
   }
 }
