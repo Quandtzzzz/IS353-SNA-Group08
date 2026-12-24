@@ -531,8 +531,8 @@ def plot_paired_delta_chart(paired_df: pd.DataFrame, out_path: Path):
 # ==============================================================================
 # 6. CHAY TOAN BO PIPELINE HI03
 # ==============================================================================
-def main():
-    repo_root = Path(__file__).resolve().parent.parent
+def main(repo_root=None):
+    repo_root = Path(repo_root) if repo_root is not None else Path(__file__).resolve().parent.parent
     art_in = repo_root / "artifacts_gd1_gd2"
     art_out = repo_root / "artifacts_gd3_hi03"
     fig_out = repo_root / "figures"
@@ -690,6 +690,9 @@ def main():
     plot_bootstrap_ci_chart(ci_df, fig1)
     plot_paired_delta_chart(pb_df, fig2)
 
+    def rel_posix(p: Path) -> str:
+        return p.resolve().relative_to(repo_root.resolve()).as_posix()
+
     audit_out = {
         "task": "HI03",
         "test_samples": int(len(y_true)),
@@ -701,17 +704,22 @@ def main():
         "comparisons_evaluated": int(len(pb_df)),
         "exact_match_with_master_summary": True,
         "outputs": {
-            "bootstrap_ci_csv": str(art_out / "hi03_bootstrap_95ci_summary.csv"),
-            "mcnemar_csv": str(art_out / "hi03_mcnemar_test_results.csv"),
-            "paired_bootstrap_csv": str(art_out / "hi03_paired_bootstrap_results.csv"),
-            "figure_ci_all_models": str(fig1),
-            "figure_paired_delta": str(fig2),
+            "bootstrap_ci_csv": rel_posix(art_out / "hi03_bootstrap_95ci_summary.csv"),
+            "mcnemar_csv": rel_posix(art_out / "hi03_mcnemar_test_results.csv"),
+            "paired_bootstrap_csv": rel_posix(art_out / "hi03_paired_bootstrap_results.csv"),
+            "figure_ci_all_models": rel_posix(fig1),
+            "figure_paired_delta": rel_posix(fig2),
         },
     }
     with open(art_out / "hi03_statistical_audit.json", "w", encoding="utf-8") as fh:
         json.dump(audit_out, fh, indent=2, ensure_ascii=False)
 
-    print(f"\n[DONE] Da xuat toan bo ket qua HI03 vao:\n  - {art_out}\n  - {fig1}\n  - {fig2}")
+    print(
+        f"\n[DONE] Da xuat toan bo ket qua HI03 (duong dan tuong doi):\n"
+        f"  - {rel_posix(art_out)}/\n"
+        f"  - {rel_posix(fig1)}\n"
+        f"  - {rel_posix(fig2)}"
+    )
 
 
 if __name__ == "__main__":
