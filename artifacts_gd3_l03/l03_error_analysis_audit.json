@@ -13,13 +13,13 @@
   "curated_examples_count": 12,
   "demo_conversations_handoff_count": 8,
   "outputs": {
-    "transition_matrix_csv": "C:\\Users\\ASUS\\Documents\\GitHub\\IS353-SNA-Group08\\artifacts_gd3_l03\\l03_transition_matrix_summary.csv",
-    "quadrant_network_profile_csv": "C:\\Users\\ASUS\\Documents\\GitHub\\IS353-SNA-Group08\\artifacts_gd3_l03\\l03_quadrant_network_profile.csv",
-    "late_fusion_all_flips_csv": "C:\\Users\\ASUS\\Documents\\GitHub\\IS353-SNA-Group08\\artifacts_gd3_l03\\l03_all_flips_late_fusion.csv",
-    "early_l2_all_flips_csv": "C:\\Users\\ASUS\\Documents\\GitHub\\IS353-SNA-Group08\\artifacts_gd3_l03\\l03_all_flips_early_l2.csv",
-    "curated_12_examples_csv": "C:\\Users\\ASUS\\Documents\\GitHub\\IS353-SNA-Group08\\artifacts_gd3_l03\\l03_curated_12_examples_early_l2.csv",
-    "demo_handoff_csv": "C:\\Users\\ASUS\\Documents\\GitHub\\IS353-SNA-Group08\\artifacts_gd3_l03\\l03_demo_conversations_handoff.csv",
-    "figure_transition_comparison": "C:\\Users\\ASUS\\Documents\\GitHub\\IS353-SNA-Group08\\figures\\l03_4way_transition_comparison.png",
-    "figure_structural_bias": "C:\\Users\\ASUS\\Documents\\GitHub\\IS353-SNA-Group08\\figures\\l03_quadrant_structural_bias.png"
+    "transition_matrix_csv": "artifacts_gd3_l03/l03_transition_matrix_summary.csv",
+    "quadrant_network_profile_csv": "artifacts_gd3_l03/l03_quadrant_network_profile.csv",
+    "late_fusion_all_flips_csv": "artifacts_gd3_l03/l03_all_flips_late_fusion.csv",
+    "early_l2_all_flips_csv": "artifacts_gd3_l03/l03_all_flips_early_l2.csv",
+    "curated_12_examples_csv": "artifacts_gd3_l03/l03_curated_12_examples_early_l2.csv",
+    "demo_handoff_csv": "artifacts_gd3_l03/l03_demo_conversations_handoff.csv",
+    "figure_transition_comparison": "figures/l03_4way_transition_comparison.png",
+    "figure_structural_bias": "figures/l03_quadrant_structural_bias.png"
   }
 }
