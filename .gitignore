@@ -1,4 +1,25 @@
+# Python & Cache
 __pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Jupyter & Colab temp
 .ipynb_checkpoints/
+extracted_*/
+
+# IDE & OS
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Temporary archives & local Streamlit artifacts
+*.zip
+.streamlit/
